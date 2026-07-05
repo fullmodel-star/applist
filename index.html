@@ -1,0 +1,264 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App 管理儀表板</title>
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#0f172a;--sub:#64748b;--line:#e2e8f0;--sky:#0ea5e9}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#131c2e;--ink:#e8eefc;--sub:#94a3b8;--line:#233047}}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);padding:22px 16px 60px}
+.wrap{max-width:1040px;margin:0 auto}
+h1{font-size:1.5rem;margin:0 0 4px}.sub{color:var(--sub);font-size:.85rem;margin-bottom:16px}
+h2{font-size:1.05rem;margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+.sum{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-weight:700;font-size:.86rem;display:flex;align-items:center;gap:7px;box-shadow:0 2px 8px rgba(2,132,199,.06)}
+.pill b{font-size:1.15rem}
+.tablewrap{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow-x:auto;box-shadow:0 4px 18px rgba(2,132,199,.07)}
+table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:920px}
+th{text-align:left;padding:11px 12px;color:var(--sub);font-weight:700;border-bottom:2px solid var(--line);white-space:nowrap;font-size:.76rem}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.nm b{font-size:.93rem}.br{display:inline-block;margin-left:6px;font-size:.66rem;background:#f59e0b;color:#fff;padding:1px 6px;border-radius:6px}
+.cat{font-size:.74rem;font-weight:800;color:#fff;background:var(--c);padding:2px 9px;border-radius:999px;white-space:nowrap}
+.stat{white-space:nowrap;font-weight:700;font-size:.8rem}
+.s-dirty .stat{color:#ef4444}.s-ahead .stat{color:#f97316}.s-synced .stat{color:#10b981}.s-norepo .stat{color:#eab308}.s-local .stat{color:#94a3b8}
+.ver{font-family:ui-monospace,monospace;color:var(--sky);font-weight:700;white-space:nowrap}
+.date{white-space:nowrap}.date .ago{display:block;color:var(--sub);font-size:.7rem}.date.stale{color:#ef4444}
+.todo{font-size:.8rem;line-height:1.4}.todo.pending{color:#b45309;font-weight:600}.todo.ok{color:#94a3b8}
+@media(prefers-color-scheme:dark){.todo.pending{color:#fbbf24}}
+.note{font-size:.78rem;color:var(--sub);line-height:1.45;min-width:230px;max-width:340px}
+.url a{color:var(--sky);text-decoration:none;font-weight:600;font-size:.76rem;word-break:break-all}
+.url a:hover{text-decoration:underline}
+tr.s-dirty td,tr.s-ahead td{background:rgba(239,68,68,.045)}
+.foot{color:var(--sub);font-size:.78rem;margin-top:20px;line-height:1.7}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+</style></head><body><div class="wrap">
+<h1>📊 App 管理儀表板</h1>
+<div class="sub">共 23 支（英語 16／其他 7）　·　產生 2026-07-05 06:37　·　按「重新整理.bat」更新　·　待辦改 todos.json</div>
+
+<h2>📚 英語 App　<span style="font-size:.8rem;font-weight:400;color:var(--sub)">全部無待辦 ✅</span></h2>
+<div class="sum">
+  <div class="pill">⏳ <b>0</b> 有待辦</div>
+  <div class="pill">🟢 <b>16</b> 已同步</div>
+  <div class="pill">🔴 <b>0</b> 需提交</div>
+</div>
+<div class="tablewrap"><table>
+  <thead><tr><th>App</th><th>分類</th><th>版控狀態</th><th>版本</th><th>最後更新</th><th>版本更新摘要</th><th>內容待辦（尚差什麼）</th><th>線上（連結）</th></tr></thead>
+  <tbody><tr class="s-synced">
+    <td class="nm"><b>01_國小1200</b></td>
+    <td><span class="cat" style="--c:#0ea5e9">單字</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">engpomo1200-v10</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">精準對齊教育部官方基本1200字詞（0多餘0缺漏）</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/english1200/" target="_blank">fullmodel-star.github.io/english1200</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>02_國中2000</b></td>
+    <td><span class="cat" style="--c:#0ea5e9">單字</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">engpomo-v13</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">補完官方1995字全例句</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/english2000/" target="_blank">fullmodel-star.github.io/english2000</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>03_國中英語句型</b></td>
+    <td><span class="cat" style="--c:#f59e0b">句型</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">pinju-v15</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">多鄰國式拼句，7關63單元630題，提示鈕/長按發音/錯位紅框</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/englishS/" target="_blank">fullmodel-star.github.io/englishS</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>04_高中6000</b></td>
+    <td><span class="cat" style="--c:#0ea5e9">單字</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">senior6000-v7</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">大考中心官方6005字，中文+例句100%補齊</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/english6000/" target="_blank">fullmodel-star.github.io/english6000</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>05_高中會考複習</b></td>
+    <td><span class="cat" style="--c:#8b5cf6">題庫</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">cap-review-v4</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">會考統一版，講義+題庫練習分Unit</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/cap-english/" target="_blank">fullmodel-star.github.io/cap-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>06_大學會考複習</b></td>
+    <td><span class="cat" style="--c:#8b5cf6">題庫</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">gsat-review-v3</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">學測英文完整題庫App+講義</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/gsat-english/" target="_blank">fullmodel-star.github.io/gsat-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>07_多益單字</b></td>
+    <td><span class="cat" style="--c:#0ea5e9">單字</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">vocab-toeic-v2</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">874字，成人專業版沿用6000引擎+音標</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/toeic-vocab/" target="_blank">fullmodel-star.github.io/toeic-vocab</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>08_托福單字</b></td>
+    <td><span class="cat" style="--c:#0ea5e9">單字</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">vocab-toefl-v2</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">896字，成人專業版沿用6000引擎+音標</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/toefl-vocab/" target="_blank">fullmodel-star.github.io/toefl-vocab</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>09_旅遊英文</b></td>
+    <td><span class="cat" style="--c:#10b981">會話</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">travel-en-v6</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">v6：23情境426句+跨文化備註+兒童遊戲層+行前精靈+個人化資料卡</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/travel-english/" target="_blank">fullmodel-star.github.io/travel-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>10_家庭生活英語</b></td>
+    <td><span class="cat" style="--c:#10b981">會話</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">family-en-v2</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">比照旅遊引擎，10情境生活會話</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/family-english/" target="_blank">fullmodel-star.github.io/family-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>11_校園生活英語</b></td>
+    <td><span class="cat" style="--c:#10b981">會話</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">campus-en-v2</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">比照旅遊引擎，10情境校園會話</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/campus-english/" target="_blank">fullmodel-star.github.io/campus-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>12_生活辦事英文</b></td>
+    <td><span class="cat" style="--c:#10b981">會話</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">life-en-v3</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">13情境208句，諧音+跨文化備註</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/errand-english/" target="_blank">fullmodel-star.github.io/errand-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>13_社交英文</b></td>
+    <td><span class="cat" style="--c:#10b981">會話</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">social-en-v3</td>
+    <td class="date ">2026-07-04<span class="ago">0 天前</span></td>
+    <td class="note">13情境208句，諧音+跨文化備註</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/social-english/" target="_blank">fullmodel-star.github.io/social-english</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>14_英語學習入口</b></td>
+    <td><span class="cat" style="--c:#ec4899">入口</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">hub-v4</td>
+    <td class="date ">2026-07-05<span class="ago">0 天前</span></td>
+    <td class="note">hub-v4：總入口+跨App學習儀表板，補多益/托福進度彙整</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/english-hub/" target="_blank">fullmodel-star.github.io/english-hub</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>15_會考英語題庫</b></td>
+    <td><span class="cat" style="--c:#8b5cf6">題庫</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">capqb-v12</td>
+    <td class="date ">2026-07-05<span class="ago">0 天前</span></td>
+    <td class="note">官方110-115共226閱讀+6年聽力，整卷模擬/題型/弱點/錯題</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/cap-qbank/" target="_blank">fullmodel-star.github.io/cap-qbank</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>16_學測英語題庫</b></td>
+    <td><span class="cat" style="--c:#8b5cf6">題庫</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">gsatqb-v13</td>
+    <td class="date ">2026-07-05<span class="ago">0 天前</span></td>
+    <td class="note">大考中心官方110-115共281題五大題型（共用cap引擎，無聽力）</td>
+    <td><span class="todo ok">✅ 無待辦</span></td>
+    <td class="url"><a href="https://fullmodel-star.github.io/gsat-qbank/" target="_blank">fullmodel-star.github.io/gsat-qbank</a></td>
+  </tr></tbody></table></div>
+
+<h2>🗂️ 其他 App</h2>
+<div class="tablewrap"><table>
+  <thead><tr><th>App</th><th>分類</th><th>版控狀態</th><th>版本</th><th>最後更新</th><th>版本更新摘要</th><th>線上（連結）</th></tr></thead>
+  <tbody><tr class="s-dirty">
+    <td class="nm"><b>18_健康管理</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-dirty">🔴 未提交 3 項</span></td>
+    <td class="ver">health-app-v11</td>
+    <td class="date ">2026-06-14<span class="ago">21 天前</span></td>
+    <td class="note">v11：準備上架 Google Play（AAB 建置環境已備妥）</td>
+    
+    <td class="url"><a href="https://fullmodel-star.github.io/healthcare/" target="_blank">fullmodel-star.github.io/healthcare</a></td>
+  </tr><tr class="s-dirty">
+    <td class="nm"><b>19_名片管理</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-dirty">🔴 未提交 2 項</span></td>
+    <td class="ver">bizcard-pwa-v16</td>
+    <td class="date ">2026-06-13<span class="ago">21 天前</span></td>
+    <td class="note">v16：名片辨識/管理 PWA</td>
+    
+    <td class="url"><a href="https://fullmodel-star.github.io/namecardforlucas/" target="_blank">fullmodel-star.github.io/namecardforlucas</a></td>
+  </tr><tr class="s-dirty">
+    <td class="nm"><b>20_瑞士義大利行程</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-dirty">🔴 未提交 1 項</span></td>
+    <td class="ver">travel-itinerary-v22</td>
+    <td class="date ">2026-06-11<span class="ago">23 天前</span></td>
+    <td class="note">v22：瑞士+義大利行程 PWA</td>
+    
+    <td class="url"><a href="https://fullmodel-star.github.io/travel0614/" target="_blank">fullmodel-star.github.io/travel0614</a></td>
+  </tr><tr class="s-local">
+    <td class="nm"><b>21_資產管理</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-local">⚪ 本機檔（無版控）</span></td>
+    <td class="ver">asset-mgr-v64</td>
+    <td class="date ">2026-06-13<span class="ago">21 天前</span></td>
+    <td class="note">v64：資產管理（本機檔）</td>
+    
+    <td class="url">—</td>
+  </tr><tr class="s-local">
+    <td class="nm"><b>22_男友救星</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-local">⚪ 本機檔（無版控）</span></td>
+    <td class="ver">—</td>
+    <td class="date ">2026-06-13<span class="ago">21 天前</span></td>
+    <td class="note">本機小工具</td>
+    
+    <td class="url">—</td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>23_足球預測</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">wc2026-v4.5.2</td>
+    <td class="date ">2026-07-01<span class="ago">3 天前</span></td>
+    <td class="note">v4.5：世界盃推估器，淘汰賽分頁/近期賽事/準確度回測</td>
+    
+    <td class="url"><a href="https://fullmodel-star.github.io/footballscore/" target="_blank">fullmodel-star.github.io/footballscore</a></td>
+  </tr><tr class="s-synced">
+    <td class="nm"><b>24_登山日誌</b></td>
+    <td><span class="cat" style="--c:#94a3b8">其他</span></td>
+    <td><span class="stat s-synced">🟢 已同步</span></td>
+    <td class="ver">hj-v1</td>
+    <td class="date stale">2026-05-26<span class="ago">39 天前</span></td>
+    <td class="note">v1：登山紀錄</td>
+    
+    <td class="url"><a href="https://fullmodel-star.github.io/hikinglog/" target="_blank">fullmodel-star.github.io/hikinglog</a></td>
+  </tr></tbody></table></div>
+
+<div class="foot">
+<b>版控狀態：</b>
+<div class="legend"><span>🔴 有未提交變更</span><span>🟠 已提交未推送</span><span>🟡 沒設遠端</span><span>🟢 已同步</span><span>⚪ 無 git</span></div>
+<div style="margin-top:6px">「內容待辦」＝這支 App 內容/功能還缺什麼（來自 todos.json，可自行編輯）；⏳=有待辦、✅=無。版控超過 30 天標紅。</div>
+</div>
+</div></body></html>
